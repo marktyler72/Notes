@@ -25,7 +25,9 @@ Set the name of the default branch to main for compatability with Github.
     $ git config --global init.defaultBranch main
 ~~~
 
-Generate an ssh key to authenticate with Github  
+Generate an ssh key to authenticate with Github.
+Note that you may have already generated ssh keys on the machine for other purposes. In that case
+skip the keygen step and copy the id_ed25519.pub to github.
 ~~~
     $ ssh-keygen -t ed25519 -C "99153612+marktyler72@users.noreply.github.com"
 ~~~
